@@ -2,7 +2,7 @@
 
 A full-stack GraphQL app covering the main concepts — queries, mutations, subscriptions, types, fragments, and more. Built with Apollo Server, React, and Tailwind CSS.
 
-**[Live Demo →](https://your-app.vercel.app)**
+**[Live Demo →](https://graph-ql-learning-hub.vercel.app/)**
 
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
